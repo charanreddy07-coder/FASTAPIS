@@ -1,7 +1,6 @@
 from pydantic import BaseModel
 
-
-class Employee(BaseModel):
+class Emply(BaseModel):
     id:int
     name:str
     work:str
